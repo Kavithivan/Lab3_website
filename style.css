@@ -1,0 +1,276 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body & background */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-image: url('website-html-code-browser-view-printed-white-paper-closeup-view.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #f5f7ff;
+}
+
+/* Main container using lecturer's layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Logo area */
+.logo {
+    display: flex;
+    flex-direction: row;
+    min-height: 100px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.logo img {
+    max-width: 220px;
+}
+
+.site-title h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    color: black;
+}
+
+.site-title p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+    color: black;
+}
+
+/* Navigation bar */
+.navigation {
+    display: flex;
+    flex-direction: row;
+    min-height: 50px;
+    margin-top: 10px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: rgba(6, 24, 68, 0.95);
+    padding: 10px 40px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #f5f7ff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 6px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.navigation a:hover {
+    background-color: #1a4ad9;
+    transform: translateY(-1px);
+}
+
+.navigation a.active {
+    background-color: #f5f7ff;
+    color: #061848;
+}
+
+/* Content layout */
+.content {
+    display: flex;
+    flex-direction: row;
+    min-height: 300px;
+    margin-top: 10px;
+    justify-content: space-between;
+    padding: 15px 40px 20px;
+    gap: 20px;
+}
+
+/* Sidebar */
+.side_bar {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(6, 24, 68, 0.95);
+    flex-basis: 22%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.side_bar h3 {
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    padding-bottom: 6px;
+}
+
+.side_bar ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+.side_bar li {
+    margin-top: 8px;
+}
+
+.side_bar a {
+    text-decoration: none;
+    color: #d4e1ff;
+    font-size: 0.95rem;
+}
+
+.side_bar a:hover {
+    text-decoration: underline;
+}
+
+/* Main body area */
+.body_area {
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(10, 45, 110, 0.96);
+    flex-basis: 73%;
+    padding: 25px 25px 30px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+.body_area h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.body_area h3 {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+
+.body_area p {
+    margin-top: 6px;
+    font-size: 0.98rem;
+}
+
+.body_area ul {
+    margin-left: 20px;
+    margin-top: 6px;
+}
+
+.body_area li {
+    margin-top: 5px;
+}
+
+/* Footer */
+.footer {
+    display: flex;
+    flex-direction: row;
+    background-color: rgba(6, 24, 68, 0.95);
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    min-height: 50px;
+    color: #f5f7ff;
+    font-size: 0.9rem;
+}
+
+/* Home page links */
+.home-links {
+    margin-top: 12px;
+}
+
+.home-links a {
+    color: #ffdd88;
+    text-decoration: none;
+}
+
+.home-links a:hover {
+    text-decoration: underline;
+}
+
+/* BIODATA TABLE (from Lab 2) */
+.body_area table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.body_area th,
+.body_area td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+.body_area th {
+    background-color: #f0f4ff;
+    font-weight: 600;
+}
+
+.body_area img {
+    width: 120px;
+    height: 120px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+/* Cards for hobbies & campus life */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: rgba(17, 59, 135, 0.98);
+    border-radius: 10px;
+    padding: 15px 18px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.25);
+}
+
+.card h3 {
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 0.95rem;
+}
+
+/* Simple responsive adjustments */
+@media (max-width: 800px) {
+    .content {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .side_bar,
+    .body_area {
+        flex-basis: 100%;
+    }
+
+    .navigation {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .logo {
+        flex-direction: column;
+        text-align: center;
+    }
+}
